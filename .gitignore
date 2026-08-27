@@ -1,0 +1,10 @@
+# Local input generated for manual/auditor runs.
+/data.txt
+
+# Native binaries built in the project root.
+/linear-stats
+/linear-stats.exe
+
+# Go test and coverage artifacts.
+*.test
+coverage.out
